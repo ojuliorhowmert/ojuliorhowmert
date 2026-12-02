@@ -7,8 +7,8 @@
 
 <p align="center">
   <a href="https://ojuliorhowmert.github.io/Portfolio/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/juliocrrodrigues/">LinkedIn</a> ·
-  <a href="https://www.instagram.com/ojuliorhowmert/">Instagram</a> ·
+  <a href="https://www.linkedin.com/in/juliocrrodrigues/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+  <a href="https://www.instagram.com/ojuliorhowmert/" target="_blank" rel="noopener noreferrer">Instagram</a> ·
   <a href="mailto:rhowmertjulio97@gmail.com">Email</a>
 </p>
 
@@ -54,8 +54,8 @@ I am open to professional connections, digital projects and opportunities where 
 
 <p>
   <a href="mailto:rhowmertjulio97@gmail.com">rhowmertjulio97@gmail.com</a> ·
-  <a href="https://www.linkedin.com/in/juliocrrodrigues/">LinkedIn</a> ·
-  <a href="https://www.instagram.com/ojuliorhowmert/">Instagram</a>
+  <a href="https://www.linkedin.com/in/juliocrrodrigues/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+  <a href="https://www.instagram.com/ojuliorhowmert/" target="_blank" rel="noopener noreferrer">Instagram</a>
 </p>
 
 ---
@@ -85,8 +85,8 @@ Estou aberto a conexões profissionais, projetos digitais e oportunidades em que
 
 <p>
   <a href="mailto:rhowmertjulio97@gmail.com">rhowmertjulio97@gmail.com</a> ·
-  <a href="https://www.linkedin.com/in/juliocrrodrigues/">LinkedIn</a> ·
-  <a href="https://www.instagram.com/ojuliorhowmert/">Instagram</a>
+  <a href="https://www.linkedin.com/in/juliocrrodrigues/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+  <a href="https://www.instagram.com/ojuliorhowmert/" target="_blank" rel="noopener noreferrer">Instagram</a>
 </p>
 
 <sub>Construindo soluções digitais com tecnologia, estratégia e criatividade.</sub>
