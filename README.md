@@ -1,15 +1,9 @@
 <h1 align="center">Hi, I'm Júlio Rhowmert 👋</h1>
 
-
-
-
 <p align="center">
   <strong>IT and Marketing Specialist</strong><br>
-Development · Marketing · Management
+  Development · Marketing · Management
 </p>
-
-
-
 
 <p align="center">
   <a href="https://ojuliorhowmert.github.io/Portfolio/">Portfolio</a> ·
@@ -17,37 +11,20 @@ Development · Marketing · Management
   <a href="mailto:rhowmertjulio97@gmail.com">Email</a>
 </p>
 
-
-
-
 ---
-
-
-
 
 ## About me
 
-
-
-
 I combine technology, creativity and strategy to turn ideas into digital experiences that deliver results.
+
 My work brings together web development, UX/UI, paid media, design, data analysis and process improvement. I enjoy understanding business challenges, building clear solutions and measuring the impact of each decision.
-
-
-
 
 - Experience serving more than **60 clients** across **3 countries**
 - Websites, landing pages and digital experiences
 - Performance campaigns, dashboards and data driven decisions
 - A practical bridge between technology, communication and business goals
 
-
-
-
 ## Technologies and tools
-
-
-
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
@@ -64,17 +41,49 @@ My work brings together web development, UX/UI, paid media, design, data analysi
   <img src="https://img.shields.io/badge/Meta_Ads-0668E1?style=flat-square&logo=meta&logoColor=white" alt="Meta Ads">
 </p>
 
-
-
-
 ## Featured project
-
-
-
 
 ### [Personal portfolio](https://github.com/ojuliorhowmert/Portfolio)
 
-
-
-
 A presentation of my experience in IT, marketing, web development and digital strategy, built with React, TypeScript and Vite.
+
+## Let's connect
+
+I am open to professional connections, digital projects and opportunities where technology and strategy can create measurable results.
+
+<p>
+  <a href="mailto:rhowmertjulio97@gmail.com">rhowmertjulio97@gmail.com</a> ·
+  <a href="https://www.linkedin.com/in/juliocrrodrigues/">LinkedIn</a>
+</p>
+
+---
+
+# Versão em português
+
+## Sobre mim
+
+Uno tecnologia, criatividade e estratégia para transformar ideias em experiências digitais que geram resultado.
+
+Minha atuação combina desenvolvimento web, UX/UI, tráfego pago, design, análise de dados e organização de processos. Gosto de entender o problema de negócio, construir soluções claras e acompanhar o impacto de cada decisão.
+
+- Experiência atendendo mais de **60 clientes** em **3 países**
+- Desenvolvimento de sites, landing pages e experiências digitais
+- Campanhas de performance, dashboards e análise de indicadores
+- Integração entre visão técnica, comunicação e objetivos de negócio
+
+## Projeto em destaque
+
+### [Portfólio pessoal](https://github.com/ojuliorhowmert/Portfolio)
+
+Uma apresentação das minhas experiências em TI, marketing, desenvolvimento web e estratégia digital, publicada com React, TypeScript e Vite.
+
+## Vamos conversar?
+
+Estou aberto a conexões profissionais, projetos digitais e oportunidades em que tecnologia e estratégia possam gerar resultados concretos.
+
+<p>
+  <a href="mailto:rhowmertjulio97@gmail.com">rhowmertjulio97@gmail.com</a> ·
+  <a href="https://www.linkedin.com/in/juliocrrodrigues/">LinkedIn</a>
+</p>
+
+<sub>Construindo soluções digitais com tecnologia, estratégia e criatividade.</sub>
