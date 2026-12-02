@@ -52,11 +52,7 @@ A presentation of my experience in IT, marketing, web development and digital st
 
 I am open to professional connections, digital projects and opportunities where technology and strategy can create measurable results.
 
-<p>
-  <a href="mailto:rhowmertjulio97@gmail.com">rhowmertjulio97@gmail.com</a> ·
-  <a href="https://www.linkedin.com/in/juliocrrodrigues/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
-  <a href="https://www.instagram.com/ojuliorhowmert/" target="_blank" rel="noopener noreferrer">Instagram</a>
-</p>
+
 
 ---
 
@@ -83,10 +79,6 @@ Uma apresentação das minhas experiências em TI, marketing, desenvolvimento we
 
 Estou aberto a conexões profissionais, projetos digitais e oportunidades em que tecnologia e estratégia possam gerar resultados concretos.
 
-<p>
-  <a href="mailto:rhowmertjulio97@gmail.com">rhowmertjulio97@gmail.com</a> ·
-  <a href="https://www.linkedin.com/in/juliocrrodrigues/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
-  <a href="https://www.instagram.com/ojuliorhowmert/" target="_blank" rel="noopener noreferrer">Instagram</a>
-</p>
+
 
 <sub>Construindo soluções digitais com tecnologia, estratégia e criatividade.</sub>
